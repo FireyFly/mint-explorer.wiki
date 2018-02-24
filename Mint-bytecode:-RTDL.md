@@ -50,16 +50,16 @@ See also [the mint-explorer source](https://github.com/FireyFly/mint-explorer/bl
 |  2b
 |  2c
 |  2d | `not         rz, rx         ` | Negates a bool
-|  2e
+|  2e                               | | *(Some kind of interaction with host?)*
 |  2f
-|  30 | `jmp         v              ` | PC += v
-|  31 | `jmp if      v, rz          ` | PC += v if rz
-|  32 | `jmp not     v, rz          ` | PC += v if not rz
+|  30 | `jmp         v              ` | `PC += v`
+|  31 | `jmp if      v, rz          ` | `PC += v if rz`
+|  32 | `jmp not     v, rz          ` | `PC += v if not rz`
 |  33 | `decl        z, x           ` | Declares function with z local regs, of with x are "special" (see below)
 |  34 | `ret                        ` | (if void function)
 |  35 | `ret         rx             ` | (if non-void function--in practice always(?) r0)
 |  36 | `call        v              ` | Calls *xref'd* method
-|  37
+|  37                               | | *(Some kind of interaction with host--typically called with 1, 30, 60, 180. Possibly "wait n frames")*
 |  38 | `copy?       rz, rx, ry     ` | memcpy(rz, rx, ry) essentially (ry tyically found via sizeof)
 |  39
 |  3a | `new         rz, v          ` | Create object of *xref'd* class
