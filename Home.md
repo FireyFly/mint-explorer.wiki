@@ -4,9 +4,9 @@ This mainly exists as a place to document the Mint bytecode format.
 
 ## File format
 * XBIN
-* [[Mint archive & file format: RTDL|mint-format-rtdl]]
-* [[Mint archive & file format: K3D|mint-format-k3d]]
+* [[Mint archive & file format: RTDL|Mint-format:-RTDL]]
+* [[Mint archive & file format: K3D|Mint-format:-K3D]]
 
 ## Bytecode format
-* [[Bytecode format: RTDL|mint-bytecode-rtdl]]
-* [[Bytecode format: K3D|mint-bytecode-k3d]]
+* [[Bytecode format: RTDL|Mint-bytecode:-RTDL]]
+* [[Bytecode format: K3D|Mint-bytecode:-K3D]]
